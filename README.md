@@ -30,7 +30,7 @@ Compartilho meus estudos, exercícios e projetos simples para mostrar minha evol
 ---
 
 ### 📫 Vamos nos conectar?
-- Email: nathaliajb1@hotmail.com
+- Email: nathalia.costasantos1302@gmail.com
 
 ✨ Obrigada por visitar meu perfil!
 
